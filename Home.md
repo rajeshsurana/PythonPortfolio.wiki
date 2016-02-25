@@ -227,3 +227,15 @@ You can find the code [here](https://github.com/rajeshsurana/PythonPortfolio/tre
 Here is the screenshot of the blog with dummy user Ashwin logged in to home page->
 
 ![Blog](https://raw.githubusercontent.com/rajeshsurana/PythonPortfolio/master/Image/blog.png)
+
+## 24. Web Server in Flask - Restaurants and Menus
+I developed this web server application while completing Full Stack Foundations course on Udacity. On homepage I display restaurant list and CRUD functionality for each. You can also view menus for each restaurant by clicking on View Menu link. Menu page consists of description, price & course type of each menu. I have also added API endpoints to retrieve Restaurants and Menu data in JSON format.
+
+Here is the screenshot of the home page->
+![Restaurant home page](https://raw.githubusercontent.com/rajeshsurana/PythonPortfolio/master/Image/restauranthome.png)
+
+Here is Menu page for 'Thyme for That Vegetarian Cuisine' restaurant->
+![Restaurant Menus](https://raw.githubusercontent.com/rajeshsurana/PythonPortfolio/master/Image/restaurantmenu.png)
+
+JSON Endpoint reply for menus of a restaurant->
+![Menu in JSON forrmat](https://raw.githubusercontent.com/rajeshsurana/PythonPortfolio/master/Image/JSONmenu.png)
